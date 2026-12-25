@@ -3,8 +3,8 @@
 #
 #   brew install --cask broyojo/hadron/hadron
 cask "hadron" do
-  version "0.4.1"
-  sha256 "24721805c8eefd29be821ea07ea02dedcb5bd8849e5ec3b54e0f3017a07b22d8"
+  version "0.4.2"
+  sha256 "b791defa742717a0152dfb716fd2e0d4443cd9b79d2e595842f714eb76802af9"
 
   url "https://github.com/Broyojo/hadron/releases/download/v#{version}/Hadron-#{version}.dmg"
   name "Hadron"
